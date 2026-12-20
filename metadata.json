@@ -1,0 +1,6 @@
+{
+  "name": "TempoVoice",
+  "description": "TikTok-snelle emotionele voice-overstudio die scripts uit Claude automatisch regisseert, voorziet van expressieve stemcues, inspreekt via Gemini 3.8 TTS en exporteert als strakke WAV-audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
